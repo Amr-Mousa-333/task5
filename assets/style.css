@@ -366,7 +366,7 @@ body{
     color: white;
     font-size: 14px;
 }
-
+/* 
 
 .map-wrapper {
     flex: 1;
@@ -457,7 +457,7 @@ body{
   inset: 0;
   background: url("imeges/bakery-color.png") bottom center / cover no-repeat;
   opacity: 0.3;
-  z-index: 0;
+  z-index: 5;
 }
 
 .sec6 > *{
@@ -465,4 +465,112 @@ body{
   z-index: 666;}
 
 
+ */
+.footer-main{
+  background:#403d38;
+  color:#ccc;
+  padding:60px 0 0;
+  font-family:"Alegreya Sans";
+}
 
+.footer-main .row{
+  display:flex;
+  gap:40px;
+}
+
+.footer-main .col{
+  flex:1;
+  min-width:220px;
+}
+
+.footer-main h4{
+  color:#fff;
+  margin-bottom:20px;
+}
+
+.footer-main ul{
+  list-style:none;
+  padding:0;
+}
+
+.footer-main li{
+  border-bottom:1px solid rgba(255,255,255,.1);
+  padding:8px 0;
+}
+
+/* MAP IMAGE */
+.map-bg{
+  position:relative;
+}
+
+.map-bg::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:url("imeges/world-map.png") center / contain no-repeat;
+  opacity:.15;
+}
+
+.map-bg *{
+  position:relative;
+  z-index:1;
+}
+
+/* BOTTOM LOGO */
+.footer-bottom{
+  text-align:center;
+  padding:40px 0;
+  background:#353330;
+}
+
+.footer-bottom img{
+  width:120px;
+  margin-bottom:10px;
+}
+
+.footer-bottom p{
+  font-size:13px;
+  color:#aaa;
+}
+.contact-box{
+  position: relative;
+  padding: 30px 25px;
+  background: #403d38;
+  color: #bfbfbf;
+  font-size: 14px;
+}
+
+.contact-box::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background: url("../imeges/word-img.webp") center / contain no-repeat;
+  opacity: .12;
+}
+
+.contact-box h4{
+  color:#fff;
+  margin-bottom:25px;
+  font-size:18px;
+}
+
+.contact-item{
+  display:flex;
+  gap:15px;
+  padding:15px 0;
+  border-bottom:1px solid rgba(255,255,255,.1);
+}
+
+.contact-item:last-child{
+  border-bottom:none;
+}
+
+.contact-item i{
+  color:#c1ab84;
+  font-size:16px;
+  min-width:20px;
+}
+
+.contact-item span{
+  line-height:1.8;
+}
