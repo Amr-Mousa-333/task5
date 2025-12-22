@@ -146,7 +146,6 @@ body{
 
 .scroll{
   position: absolute;
-  /* margin-top: 550px; */
   bottom: -135px;
   left: 50%;
   transform: translateX(-50%);
@@ -440,11 +439,30 @@ body{
   color:#c1ab84;
 }
 
-/* Responsive */
 @media(max-width:768px){
   .col-lg-3, .col-md-6{
     width:100%;
     margin-bottom:30px;
   }
 }
+.sec6{
+  position: relative;
+  padding: 20px 15px;
+  color: #ccc;
+}
+
+.sec6::before{
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("imeges/bakery-color.png") bottom center / cover no-repeat;
+  opacity: 0.3;
+  z-index: 0;
+}
+
+.sec6 > *{
+  position: relative;
+  z-index: 666;}
+
+
 

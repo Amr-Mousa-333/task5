@@ -1,0 +1,8 @@
+.sec6{
+  background: url("imeges/bakery-color.png") bottom center / contain no-repeat;
+  max-width: 300px;
+  padding: 20px 15px;
+}
+.sec6{
+  background-size: cover;
+}
